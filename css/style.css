@@ -116,15 +116,47 @@ dialog .ph{max-height:60svh} dialog img{object-fit:contain}
 #music{position:fixed;top:.75rem;right:.75rem;z-index:5;font-size:.75rem}
 #music[aria-pressed=true]{background:var(--blue);color:#fff;box-shadow:0 0 0 5px var(--glow),0 8px 24px #142b4a35}
 @media(max-width:600px){
-  .timeline::before{left:0}
-  .timeline li,.timeline li:nth-child(even){width:auto;margin-left:1.25rem}
-  .notes,.gallery{grid-template-columns:1fr 1fr}
-  #dots button{width:14px}
-  .chapter{padding-inline:1rem}
-  .gallery{gap:1.2rem .8rem}
-  .polaroid{font-size:1.15rem}
-  .row{gap:.5rem}
-  .row .btn{padding-inline:.7rem}
+  body{font-size:15px}
+  .chapter{gap:1.1rem;padding:3.75rem .85rem calc(6.75rem + env(safe-area-inset-bottom))}
+  h1{font-size:clamp(2.35rem,12vw,3.3rem)}
+  h2{font-size:clamp(1.9rem,9vw,2.35rem);max-width:16ch}
+  .intro{font-size:.95rem;line-height:1.5}
+  .kicker,.hint{font-size:1.75rem}
+  .moon{top:5%;right:7%;width:52px;box-shadow:-14px 8px 0 var(--silver)}
+  .env{width:min(290px,86vw);margin-top:1.75rem}
+  .timeline{gap:1.35rem;width:100%}
+  .timeline::before{left:.35rem}
+  .timeline li,.timeline li:nth-child(even){width:auto;margin-left:1.1rem}
+  .memory{padding:.5rem;border-radius:8px}
+  .memory strong{font-size:1.3rem;line-height:1.05}
+  .notes,.gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:.9rem .7rem;width:100%}
+  .note{min-width:0}
+  .front{font-size:1.9rem}
+  .back{padding:.55rem;font-size:.78rem}
+  .gallery{gap:1.25rem .7rem}
+  .polaroid{min-width:0;padding:.4rem;font-size:1.1rem}
+  .polaroid>span:last-child{padding-top:.45rem}
+  .letter{padding:1.35rem 1.1rem;font-size:1.15rem;line-height:1.6}
+  .letter p:first-child{font-size:2rem}
+  .sky{width:100%;height:250px}
+  .closing{font-size:1.2rem;line-height:1.45}
+  .closing p:nth-last-child(-n+2){font-size:1.9rem}
+  #nav{gap:.25rem;padding:.55rem .45rem calc(.55rem + env(safe-area-inset-bottom))}
+  #nav .btn{font-size:.75rem;padding:.5rem .7rem;white-space:nowrap}
+  .where{min-width:0;flex:1}
+  #dots{display:flex;justify-content:center}
+  #dots button{width:14px;height:22px}
+  #music{top:.6rem;right:.6rem}
+  dialog{width:calc(100% - 1rem);padding:.8rem;border-radius:14px}
+  dialog .ph{max-height:55svh}
+  .row{gap:.35rem}
+  .row .btn{padding:.5rem .55rem;font-size:.75rem}
+}
+@media(max-width:380px){
+  .notes,.gallery{grid-template-columns:1fr 1fr;gap:.7rem .5rem}
+  .polaroid{font-size:1rem}
+  #nav .btn{padding-inline:.55rem}
+  #dots button{width:12px}
 }
 @media(prefers-reduced-motion:reduce){
   .snow{display:none}
