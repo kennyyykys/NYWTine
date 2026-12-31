@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>To Another Year, With You.</title>
+<link href="https://fonts.googleapis.com/css2?family=Allura&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=DM+Sans:wght@400;500&family=Playfair+Display:ital@1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<main>
+  <!-- 01 OPENING -->
+  <section class="chapter dark active" data-title="The opening">
+    <div class="moon" aria-hidden="true"></div>
+    <p class="kicker">A little something for you</p>
+    <h1>To Another Year,<br><em>With You.</em></h1>
+    <p class="intro" id="greeting"></p>
+    <button class="env float" id="openFirst" aria-label="Open your letter"><i class="paper"></i><i class="pocket"></i><i class="flap"></i><i class="seal"></i></button>
+    <p class="hint">Open your letter</p>
+  </section>
+
+  <!-- 02 OUR STORY -->
+  <section class="chapter" data-title="Our story">
+    <h2>Look how far we’ve come</h2>
+    <p class="intro">Tap a memory to open it.</p>
+    <ol class="timeline" id="timeline"></ol>
+  </section>
+
+  <!-- 03 LITTLE THINGS -->
+  <section class="chapter ice" data-title="The little things">
+    <h2>Things I adore about you</h2>
+    <p class="intro">Turn over one at a time.</p>
+    <div class="notes" id="notes"></div>
+  </section>
+
+  <!-- 04 GALLERY -->
+  <section class="chapter" data-title="Our gallery">
+    <h2>If only pictures could talk</h2>
+    <div class="gallery" id="gallery"></div>
+  </section>
+
+  <!-- 05 LETTER -->
+  <section class="chapter" data-title="The letter">
+    <h2>Something I’ve been wanting to tell you</h2>
+    <button class="env" id="openLetter" aria-expanded="false" aria-label="Open the letter"><i class="paper"></i><i class="pocket"></i><i class="flap"></i><i class="seal"></i></button>
+    <article class="letter" id="letter" hidden></article>
+  </section>
+
+  <!-- 06 NEXT CHAPTER -->
+  <section class="chapter deep" data-title="The next chapter">
+    <h2>More memories to make</h2>
+    <p class="intro">Each star holds a wish for our year.</p>
+    <div class="sky" id="sky"></div>
+    <p class="wish" id="wish" aria-live="polite"></p>
+  </section>
+
+  <!-- 07 FINALE -->
+  <section class="chapter dark" data-title="I’d choose you again">
+    <div class="snow" id="snow" aria-hidden="true"></div>
+    <h2>I’d choose you again</h2>
+    <figure class="final" id="final"></figure>
+    <div id="closing" class="closing"></div>
+    <button class="btn" id="replay">Replay our little story</button>
+  </section>
+</main>
+
+<nav id="nav" aria-label="Chapters" hidden>
+  <button class="btn" id="prev">Back</button>
+  <div class="where"><span id="label" aria-live="polite"></span><div id="dots"></div></div>
+  <button class="btn" id="next">Next</button>
+</nav>
+<button class="btn" id="music" aria-pressed="false">Play music</button>
+
+<dialog id="box" aria-label="Memory">
+  <div id="boxBody"></div>
+  <div class="row"><button class="btn" id="boxPrev">Previous</button><button class="btn" id="boxClose">Close</button><button class="btn" id="boxNext">Next</button></div>
+</dialog>
+<audio id="audio" src="assets/music/One%20Direction%20-%20Little%20Things.mp3" loop preload="none"></audio>
+<script src="js/content.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
